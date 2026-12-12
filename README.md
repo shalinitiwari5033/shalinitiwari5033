@@ -6,12 +6,12 @@
 
 I'm passionate about using data to solve real-world problems and building intelligent applications with Python, Machine Learning, and AI. I enjoy exploring datasets, discovering meaningful insights, and developing practical projects that combine data analytics with AI-powered solutions.
 
-- 🔭 **Currently working on:** Data analytics and AI-powered applications
-- 🌱 **Currently learning:** SQL, Machine Learning, Deep Learning, and Generative AI
-- 📊 **Interests:** Data Analysis, Predictive Modeling, and Data Visualization
-- 🤖 **Exploring:** LLMs, AI agents, and intelligent automation
-- 🤝 **Open to:** Internships, collaborative projects, and open-source contributions
-- 🎯 **Career goal:** Build data-driven solutions and grow as a Data Scientist or AI Engineer
+- 🔭 **Currently working on:** End-to-end Data Analytics and AI-powered projects.
+- 🌱 **Currently learning:** Advanced SQL, Machine Learning, Deep Learning, and Generative AI
+- 📊 **Core Interests:** Exploratory Data Analysis, Business Intelligence, Predictive Analytics, and Data Visualization.
+- 🤖 **Exploring:** LLMs, RAG, AI Agents, and intelligent automation
+- 🤝 **Open to:** Data Analyst internships, collaborative projects, and open-source contributions
+- 🎯 **Career goal:** Build impactful data-driven solutions and grow as a Data Analyst and AI professional.
 
 ---
 
@@ -46,11 +46,9 @@ A Python application designed to extract, process, and summarize research paper 
 
 🔗 [View Repository](https://github.com/shalinitiwari5033/Autonomous_Research_Paper_Summarizer)
 
-### 📊 Multi-Agent Data Analyst System
-An AI-powered project in development focused on assisting data analysis workflows through specialized agents.
-
-**Key areas:** Python · Data Analysis · AI Agents · Automated Insights
-
+### 📊 Customer Churn & Retention Analysis
+An end-to-end business analytics project focused on understanding customer churn patterns, identifying customer behaviour trends, and generating actionable retention insights.
+**Tech Stack:**  Python | MySQL | Power BI
 🔗 [Explore My Repositories](https://github.com/shalinitiwari5033)
 
 
