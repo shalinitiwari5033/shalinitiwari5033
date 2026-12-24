@@ -50,20 +50,6 @@ A Python application designed to extract, process, and summarize research paper 
 An end-to-end business analytics project focused on understanding customer churn patterns, identifying customer behaviour trends, and generating actionable retention insights.
 **Tech Stack:**  Python | MySQL | Power BI
 🔗 [Explore My Repositories](https://github.com/shalinitiwari5033)
-
-
-
-## 📈 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shalinitiwari5033&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shalinitiwari5033&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used programming languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=shalinitiwari5033&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
-
 ## 🤝 Connect With Me
 
 <p align="left">
